@@ -9,7 +9,7 @@ Format based on [Keep a Changelog](https://keepachangelog.com/).
 
 ### Added
 - Initial release of **BettyFay Proprietary License v1.0**.
-- SPDX identifier: `LicenseRef-BettyFay-Proprietary-1.0`.
+- SPDX identifier: `LicenseRef-BettyFay-Proprietary-1.0`. 
 - Clear separation between:
   - Proprietary scope (model identity, packaging, branding, GUI).
   - Apache-2.0 scope (underlying weights from Qwen3.5 / HauhauCS).
