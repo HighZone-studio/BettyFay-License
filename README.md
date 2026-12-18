@@ -2,73 +2,49 @@
 
 # BettyFay Proprietary License
 
-**Official license repository for the BettyFay.ai project.**  
-Maintained by **HIGH ZONE Studio** · Author: **30Bit**
-
----
+Official license repository — **HIGH ZONE Studio** · Author: **30Bit**
 
 ## Current License
 
-**BettyFay Proprietary License v1.0**  
-→ [`LICENSE`](./LICENSE)
+**BettyFay Proprietary License v1.0** → [`LICENSE`](./LICENSE)
 
 | Field | Value |
 |---|---|
-| **SPDX identifier** | `LicenseRef-BettyFay-Proprietary-1.0` |
-| **Version** | 1.0 |
-| **Scope** | Model identity, packaging (`.hzbm`), branding, `bettyfay-server`, GUI |
-| **Applies to** | `BettyLLM 1.0` (current release) |
-| **Underlying weights** | Apache-2.0 — *not* covered by this license |
+| SPDX identifier | `LicenseRef-BettyFay-Proprietary-1.0` |
+| Version | 1.0 |
+| Scope | Work identity, metadata, packaging, branding |
+| Weights | Not covered — subject to the work's original license |
 
----
+## How This License Applies
 
-## Scope — What This License Covers
+This is a **generic license**: it applies to any work that declares it
+as its governing license. The pointer lives inside the work itself —
+for example, in GGUF metadata:
 
-### ✅ Protected by this license (proprietary)
-- The **BettyFay** application and its GUI.
-- The **`.hzbm`** packaging format and trailer specification.
-- The **`bettyfay-server`** distribution (as a whole).
-- **Metadata** and **branding** (BettyLLM, BettyFay, bt-eye, hzbm).
-- The model's **identity** and **system prompt** as distributed.
+    general.license      = LicenseRef-BettyFay-Proprietary-1.0
+    general.license.name = BettyFay Proprietary License v1.0
 
-### ⚠️ Not covered — remains Apache-2.0
-- The **numerical weights** inside `.hzbm` files, derived from:
-  - Qwen3.5-4B *(Apache-2.0)*
-  - Qwen3.5-4B-Uncensored-HauhauCS-Aggressive *(Apache-2.0)*
+When you open a file's metadata and see this identifier, that work is
+governed by the version referenced. Different works may reference
+different versions of this license — for example, any model in the
+HIGH ZONE Studio family (BettyLLM, BettySLM, BettyMus, and future
+models) may reference v1.0 or a later version independently.
 
-Anyone may extract raw weights and use them under Apache-2.0.
-See [`LICENSE`](./LICENSE) §4 for details.
+## License Versions
 
----
-
-## Planned Licenses
-
-| Version | Status | Scope |
+| Version | Weights | Status |
 |---|---|---|
-| **v1.0** | ✅ Active | Identity + packaging only (weights under Apache-2.0) |
-| **v2.0** | 🔜 Planned | Full proprietary (original weights included) |
+| v1.0 | Not covered — subject to the work's original license | ✅ Active |
+| v2.0 | Covered — full proprietary | 🔜 Planned |
 
----
+## Scope — v1.0
 
-## Attribution
+**Covered (proprietary):**
+- Work identity, metadata, system prompt, packaging, branding
+- Names and marks of HIGH ZONE Studio: `HIGH ZONE`, `HIGH ZONE Studio`,
+  `BettyFay`, `bt-eye`, `hzbm`, and the `Betty` name family
+  (e.g. `BettyLLM`, `BettySLM`, `BettyMus`)
 
-This license preserves required attributions:
-
-- **llama.cpp** — MIT License — © 2023-2026 The ggml authors
-- **Qwen3.5** — Apache License 2.0 — © The Qwen team, Alibaba Cloud
-- **HauhauCS fine-tune** — Apache License 2.0 — © HauhauCS contributors
-
----
-
-## Contact
-
-**HIGH ZONE Studio** — owner and publisher of this license.  
-Author: **30Bit**
-
-For licensing inquiries, please open an issue in this repository.
-
----
-
-*This repository contains license text only. Source code and model files are
-distributed separately. The presence of this license on GitHub serves as a
-public, timestamped record of the terms under which BettyFay is offered.*
+**Not covered:**
+- The numerical weights. They remain subject to each work's original
+  license, as declared in that work's metadata and NOTICE file.
